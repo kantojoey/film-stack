@@ -34,23 +34,3 @@ function estimateEndTime(startMins, runtimeMins) {
 }
 
 export { toMinutes, toShowtimeMinutes, estimateStartTime, estimateEndTime};
-
-// TODO: Write helper functions that will get passed into handleCalculate() which will get written in App.jsx
-
-// User provides 1st movie runtime + start time
-// 2nd movie runtime + start time
-// need to convert 1st showtime to minutes
-// need to convert 1st runtime to minutes then add trailer allowance to it and add all of this to the 1st showtime turned into minutes
-// need to convert 2nd showtime to minutes + add trailer allowance
-// compare the difference between estimated 2nd movie start time and 1st movie end time (substract)
-// if a desired break length was entered, compare the desired length to the actual gap
-// depending on the result, return the break length with the relevant message
-
-// one function that takes (hours, minutes) and converts it all to a minute based number by doing (hours*60) + minutes
-
-// one function that takes (showtime, runtime, trailer allowance) and adds together to calculate estimated end time
-// this function will use the prior function to perform the conversions of the showtime/runtime
-
-// one function that takes (showtime, trailer allowance) to calculate the estimated show start time (in minute based conversion)
-
-// handleCalculate() function in App.jsx can do the comparison of the 1st movie end time and 2nd movie start time to calculate the gap between the movies as well as update the state for the message on the feasability status
